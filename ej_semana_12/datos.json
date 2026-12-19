@@ -1,0 +1,828 @@
+{
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Intel Core i7-12700K",
+      "marca": "Intel",
+      "categoria": "Procesadores",
+      "descripcion": "Procesador de 12 núcleos y 20 hilos, ideal para gaming y edición de vídeo. Socket LGA1700 y frecuencia base de 3,6 GHz.",
+      "foto": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw1db4c41c/images/data/product/50/dcca29/b68bdd02b502c843789d865cd47c328a80f63cef.jpg?sw=672",
+      "precio": 419.99,
+      "destacado": true,
+      "totalOpiniones": 3,
+      "mediaValoraciones": 4.67
+    },
+    {
+      "id": "2",
+      "nombre": "AMD Ryzen 9 5900X",
+      "marca": "AMD",
+      "categoria": "Procesadores",
+      "descripcion": "Procesador de 12 núcleos y 24 hilos para socket AM4. Gran rendimiento multihilo para creadores de contenido.",
+      "foto": "https://img.pccomponentes.com/articles/1084/10845783/1434-amd-ryzen-9-5900xt-33-48ghz.jpg",
+      "precio": 549.99,
+      "destacado": true,
+      "totalOpiniones": 2,
+      "mediaValoraciones": 4.0
+    },
+    {
+      "id": "3",
+      "nombre": "AMD Ryzen 5 5600",
+      "marca": "AMD",
+      "categoria": "Procesadores",
+      "descripcion": "Procesador de 6 núcleos y 12 hilos con una excelente relación calidad precio para jugar a 1080p.",
+      "foto": "https://img.pccomponentes.com/articles/1020/10204429/115-amd-ryzen-5-5600-35ghz-box-mejor-precio.jpg",
+      "precio": 129.9,
+      "destacado": false,
+      "totalOpiniones": 2,
+      "mediaValoraciones": 4.5
+    },
+    {
+      "id": "4",
+      "nombre": "GeForce RTX 4070",
+      "marca": "NVIDIA",
+      "categoria": "Tarjetas gráficas",
+      "descripcion": "Tarjeta gráfica con 12 GB de memoria GDDR6X, trazado de rayos y DLSS 3. Perfecta para jugar a 1440p.",
+      "foto": "https://media.ldlc.com/r1600/ld/products/00/06/03/07/LD0006030701.jpg",
+      "precio": 599.0,
+      "destacado": true,
+      "totalOpiniones": 3,
+      "mediaValoraciones": 4.67
+    },
+    {
+      "id": "5",
+      "nombre": "Radeon RX 7800 XT",
+      "marca": "AMD",
+      "categoria": "Tarjetas gráficas",
+      "descripcion": "Tarjeta gráfica con 16 GB de memoria GDDR6 para jugar a 1440p con la máxima calidad.",
+      "foto": "https://www.techpowerup.com/review/amd-radeon-rx-7800-xt/images/card1.jpg",
+      "precio": 529.95,
+      "destacado": false,
+      "totalOpiniones": 2,
+      "mediaValoraciones": 4.0
+    },
+    {
+      "id": "6",
+      "nombre": "Corsair Vengeance 32 GB DDR5",
+      "marca": "Corsair",
+      "categoria": "Memorias",
+      "descripcion": "Kit de dos módulos de 16 GB de memoria DDR5 a 6000 MHz con disipador de aluminio.",
+      "foto": "https://res.cloudinary.com/corsair-pwa/image/upload/c_scale,q_auto,w_640/products/Memory/vengeance-ddr5-blk-config/Gallery/Vengeance-DDR5-2UP-16GB-BLACK_01.png",
+      "precio": 124.5,
+      "destacado": true,
+      "totalOpiniones": 2,
+      "mediaValoraciones": 4.5
+    },
+    {
+      "id": "7",
+      "nombre": "Kingston Fury 16 GB DDR4",
+      "marca": "Kingston",
+      "categoria": "Memorias",
+      "descripcion": "Kit de dos módulos de 8 GB de memoria DDR4 a 3200 MHz, ideal para actualizar tu equipo.",
+      "foto": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf1f4e25f/images/data/product/2b/f0f038/3de29fc53ff30d91787529b8be807f1f54053598.jpg?sw=672",
+      "precio": 54.99,
+      "destacado": false,
+      "totalOpiniones": 1,
+      "mediaValoraciones": 5.0
+    },
+    {
+      "id": "8",
+      "nombre": "Samsung 990 Pro 1 TB",
+      "marca": "Samsung",
+      "categoria": "Almacenamiento",
+      "descripcion": "Disco SSD NVMe PCIe 4.0 con velocidades de lectura de hasta 7450 MB/s.",
+      "foto": "https://images.samsung.com/is/image/samsung/p6pim/uk/mz-v9p1t0bw/gallery/uk-990pro-nvme-m2-ssd-mz-v9p1t0bw-534234835?$624_468_PNG$",
+      "precio": 109.99,
+      "destacado": true,
+      "totalOpiniones": 3,
+      "mediaValoraciones": 4.67
+    },
+    {
+      "id": "9",
+      "nombre": "Seagate Barracuda 2 TB",
+      "marca": "Seagate",
+      "categoria": "Almacenamiento",
+      "descripcion": "Disco duro mecánico de 3,5 pulgadas y 7200 rpm para guardar todos tus archivos.",
+      "foto": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwf9b49423/images/data/product/f7/d0124a/a33339de296431d451a7ecc0242e249679d09f96.jpg?sw=672",
+      "precio": 64.9,
+      "destacado": false,
+      "totalOpiniones": 2,
+      "mediaValoraciones": 3.5
+    },
+    {
+      "id": "10",
+      "nombre": "LG UltraGear 27",
+      "marca": "LG",
+      "categoria": "Monitores",
+      "descripcion": "Monitor gaming de 27 pulgadas con panel IPS, resolución QHD y 165 Hz de refresco.",
+      "foto": "https://www.lg.com/content/dam/channel/wcms/nz/images/it-monitors/27gp850-b_aau_ehap_nz_c/gallery/D-1.jpg",
+      "precio": 289.0,
+      "destacado": true,
+      "totalOpiniones": 2,
+      "mediaValoraciones": 4.5
+    },
+    {
+      "id": "11",
+      "nombre": "Logitech G502 Hero",
+      "marca": "Logitech",
+      "categoria": "Periféricos",
+      "descripcion": "Ratón gaming con sensor de 25600 ppp, 11 botones programables y pesos ajustables.",
+      "foto": "https://resource.logitechg.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/non-braid/hyjal-g502-hero/2025/g502-hero-mouse-top-angle-gallery-1.png",
+      "precio": 49.99,
+      "destacado": false,
+      "totalOpiniones": 3,
+      "mediaValoraciones": 4.33
+    },
+    {
+      "id": "12",
+      "nombre": "Corsair K70 RGB",
+      "marca": "Corsair",
+      "categoria": "Periféricos",
+      "descripcion": "Teclado mecánico con interruptores Cherry MX, iluminación RGB y reposamuñecas.",
+      "foto": "https://res.cloudinary.com/corsair-pwa/image/upload/c_scale,q_auto,w_640/products/Gaming-Keyboards/CH-9109010-NA/Gallery/K70_RGB_MK2_01.png",
+      "precio": 159.99,
+      "destacado": false,
+      "totalOpiniones": 2,
+      "mediaValoraciones": 4.5
+    },
+    {
+      "id": "13",
+      "nombre": "Lenovo Legion 5",
+      "marca": "Lenovo",
+      "categoria": "Portátiles",
+      "descripcion": "Portátil gaming de 15,6 pulgadas con Ryzen 7, 16 GB de RAM, SSD de 1 TB y RTX 4060.",
+      "foto": "https://cdn1.smartprix.com/rx-i9pijzAQC-w1200-h1200/9pijzAQC.webp",
+      "precio": 1199.0,
+      "destacado": false,
+      "totalOpiniones": 2,
+      "mediaValoraciones": 4.0
+    },
+    {
+      "id": "14",
+      "nombre": "Asus Zenbook 14",
+      "marca": "Asus",
+      "categoria": "Portátiles",
+      "descripcion": "Portátil ultraligero de 14 pulgadas con pantalla OLED, 16 GB de RAM y SSD de 512 GB.",
+      "foto": "https://dlcdnwebimgs.asus.com/gain/2520d5e0-be26-41d0-be04-fc6ebfd289c1/w800",
+      "precio": 999.0,
+      "destacado": false,
+      "totalOpiniones": 0,
+      "mediaValoraciones": 0
+    }
+  ],
+  "caracteristicas": [
+    {
+      "id": 1,
+      "productoId": "1",
+      "caracteristica": "Núcleos / hilos",
+      "valor": "12 (8 de rendimiento + 4 eficientes) / 20"
+    },
+    {
+      "id": 2,
+      "productoId": "1",
+      "caracteristica": "Frecuencia turbo",
+      "valor": "Hasta 5,0 GHz"
+    },
+    {
+      "id": 3,
+      "productoId": "1",
+      "caracteristica": "Caché",
+      "valor": "25 MB Intel Smart Cache"
+    },
+    {
+      "id": 4,
+      "productoId": "1",
+      "caracteristica": "Gráficos integrados",
+      "valor": "Intel UHD 770"
+    },
+    {
+      "id": 5,
+      "productoId": "1",
+      "caracteristica": "Socket / potencia base",
+      "valor": "LGA1700 / 125 W"
+    },
+    {
+      "id": 6,
+      "productoId": "2",
+      "caracteristica": "Núcleos / hilos",
+      "valor": "12 / 24"
+    },
+    {
+      "id": 7,
+      "productoId": "2",
+      "caracteristica": "Frecuencia base / turbo",
+      "valor": "3,7 GHz / hasta 4,8 GHz"
+    },
+    {
+      "id": 8,
+      "productoId": "2",
+      "caracteristica": "Caché L3",
+      "valor": "64 MB"
+    },
+    {
+      "id": 9,
+      "productoId": "2",
+      "caracteristica": "Socket / TDP",
+      "valor": "AM4 / 105 W"
+    },
+    {
+      "id": 10,
+      "productoId": "2",
+      "caracteristica": "Compatibilidad PCIe",
+      "valor": "PCIe 4.0"
+    },
+    {
+      "id": 11,
+      "productoId": "3",
+      "caracteristica": "Núcleos / hilos",
+      "valor": "6 / 12"
+    },
+    {
+      "id": 12,
+      "productoId": "3",
+      "caracteristica": "Frecuencia base / turbo",
+      "valor": "3,5 GHz / hasta 4,4 GHz"
+    },
+    {
+      "id": 13,
+      "productoId": "3",
+      "caracteristica": "Caché L3",
+      "valor": "32 MB"
+    },
+    {
+      "id": 14,
+      "productoId": "3",
+      "caracteristica": "Socket / TDP",
+      "valor": "AM4 / 65 W"
+    },
+    {
+      "id": 15,
+      "productoId": "3",
+      "caracteristica": "Disipador incluido",
+      "valor": "AMD Wraith Stealth"
+    },
+    {
+      "id": 16,
+      "productoId": "4",
+      "caracteristica": "Memoria",
+      "valor": "12 GB GDDR6X, bus de 192 bits"
+    },
+    {
+      "id": 17,
+      "productoId": "4",
+      "caracteristica": "Núcleos CUDA",
+      "valor": "5888 (arquitectura Ada Lovelace)"
+    },
+    {
+      "id": 18,
+      "productoId": "4",
+      "caracteristica": "Tecnologías",
+      "valor": "Trazado de rayos y DLSS 3 con generación de fotogramas"
+    },
+    {
+      "id": 19,
+      "productoId": "4",
+      "caracteristica": "Consumo",
+      "valor": "200 W"
+    },
+    {
+      "id": 20,
+      "productoId": "4",
+      "caracteristica": "Salidas de vídeo",
+      "valor": "HDMI 2.1 y DisplayPort 1.4a"
+    },
+    {
+      "id": 21,
+      "productoId": "5",
+      "caracteristica": "Memoria",
+      "valor": "16 GB GDDR6, bus de 256 bits"
+    },
+    {
+      "id": 22,
+      "productoId": "5",
+      "caracteristica": "Procesadores de flujo",
+      "valor": "3840 (arquitectura RDNA 3)"
+    },
+    {
+      "id": 23,
+      "productoId": "5",
+      "caracteristica": "Tecnologías",
+      "valor": "Trazado de rayos y AMD FSR"
+    },
+    {
+      "id": 24,
+      "productoId": "5",
+      "caracteristica": "Consumo",
+      "valor": "263 W"
+    },
+    {
+      "id": 25,
+      "productoId": "5",
+      "caracteristica": "Salidas de vídeo",
+      "valor": "HDMI 2.1 y DisplayPort 2.1"
+    },
+    {
+      "id": 26,
+      "productoId": "6",
+      "caracteristica": "Capacidad",
+      "valor": "32 GB (2 x 16 GB)"
+    },
+    {
+      "id": 27,
+      "productoId": "6",
+      "caracteristica": "Tipo y velocidad",
+      "valor": "DDR5 a 6000 MHz"
+    },
+    {
+      "id": 28,
+      "productoId": "6",
+      "caracteristica": "Latencia",
+      "valor": "CL36"
+    },
+    {
+      "id": 29,
+      "productoId": "6",
+      "caracteristica": "Perfil de overclock",
+      "valor": "Intel XMP 3.0"
+    },
+    {
+      "id": 30,
+      "productoId": "6",
+      "caracteristica": "Disipador",
+      "valor": "Aluminio"
+    },
+    {
+      "id": 31,
+      "productoId": "7",
+      "caracteristica": "Capacidad",
+      "valor": "16 GB (2 x 8 GB)"
+    },
+    {
+      "id": 32,
+      "productoId": "7",
+      "caracteristica": "Tipo y velocidad",
+      "valor": "DDR4 a 3200 MHz"
+    },
+    {
+      "id": 33,
+      "productoId": "7",
+      "caracteristica": "Latencia / voltaje",
+      "valor": "CL16 / 1,35 V"
+    },
+    {
+      "id": 34,
+      "productoId": "7",
+      "caracteristica": "Perfil de overclock",
+      "valor": "Intel XMP 2.0"
+    },
+    {
+      "id": 35,
+      "productoId": "7",
+      "caracteristica": "Disipador",
+      "valor": "Perfil bajo"
+    },
+    {
+      "id": 36,
+      "productoId": "8",
+      "caracteristica": "Capacidad / formato",
+      "valor": "1 TB / M.2 2280"
+    },
+    {
+      "id": 37,
+      "productoId": "8",
+      "caracteristica": "Interfaz",
+      "valor": "PCIe 4.0 x4 NVMe 2.0"
+    },
+    {
+      "id": 38,
+      "productoId": "8",
+      "caracteristica": "Lectura / escritura",
+      "valor": "Hasta 7450 MB/s / hasta 6900 MB/s"
+    },
+    {
+      "id": 39,
+      "productoId": "8",
+      "caracteristica": "Cifrado",
+      "valor": "AES de 256 bits"
+    },
+    {
+      "id": 40,
+      "productoId": "8",
+      "caracteristica": "Resistencia / garantía",
+      "valor": "600 TBW / 5 años (limitada)"
+    },
+    {
+      "id": 41,
+      "productoId": "9",
+      "caracteristica": "Capacidad",
+      "valor": "2 TB"
+    },
+    {
+      "id": 42,
+      "productoId": "9",
+      "caracteristica": "Velocidad de giro",
+      "valor": "7200 rpm"
+    },
+    {
+      "id": 43,
+      "productoId": "9",
+      "caracteristica": "Caché",
+      "valor": "256 MB"
+    },
+    {
+      "id": 44,
+      "productoId": "9",
+      "caracteristica": "Interfaz",
+      "valor": "SATA 6 Gb/s"
+    },
+    {
+      "id": 45,
+      "productoId": "9",
+      "caracteristica": "Formato",
+      "valor": "3,5 pulgadas"
+    },
+    {
+      "id": 46,
+      "productoId": "10",
+      "caracteristica": "Panel",
+      "valor": "Nano IPS de 27 pulgadas"
+    },
+    {
+      "id": 47,
+      "productoId": "10",
+      "caracteristica": "Resolución",
+      "valor": "QHD (2560 x 1440)"
+    },
+    {
+      "id": 48,
+      "productoId": "10",
+      "caracteristica": "Refresco / respuesta",
+      "valor": "165 Hz / 1 ms (GtG)"
+    },
+    {
+      "id": 49,
+      "productoId": "10",
+      "caracteristica": "HDR",
+      "valor": "VESA DisplayHDR 400"
+    },
+    {
+      "id": 50,
+      "productoId": "10",
+      "caracteristica": "Sincronización adaptativa",
+      "valor": "NVIDIA G-SYNC y AMD FreeSync Premium"
+    },
+    {
+      "id": 51,
+      "productoId": "11",
+      "caracteristica": "Sensor",
+      "valor": "HERO, hasta 25600 ppp"
+    },
+    {
+      "id": 52,
+      "productoId": "11",
+      "caracteristica": "Botones programables",
+      "valor": "11"
+    },
+    {
+      "id": 53,
+      "productoId": "11",
+      "caracteristica": "Pesas ajustables",
+      "valor": "5 de 3,6 g"
+    },
+    {
+      "id": 54,
+      "productoId": "11",
+      "caracteristica": "Iluminación",
+      "valor": "LIGHTSYNC RGB"
+    },
+    {
+      "id": 55,
+      "productoId": "11",
+      "caracteristica": "Rueda",
+      "valor": "Ultrarrápida de doble modo"
+    },
+    {
+      "id": 56,
+      "productoId": "12",
+      "caracteristica": "Interruptores",
+      "valor": "Mecánicos Cherry MX"
+    },
+    {
+      "id": 57,
+      "productoId": "12",
+      "caracteristica": "Iluminación",
+      "valor": "RGB configurable por tecla"
+    },
+    {
+      "id": 58,
+      "productoId": "12",
+      "caracteristica": "Estructura",
+      "valor": "Aluminio"
+    },
+    {
+      "id": 59,
+      "productoId": "12",
+      "caracteristica": "Reposamuñecas",
+      "valor": "Desmontable"
+    },
+    {
+      "id": 60,
+      "productoId": "12",
+      "caracteristica": "Extras",
+      "valor": "Puerto USB y controles multimedia dedicados"
+    },
+    {
+      "id": 61,
+      "productoId": "13",
+      "caracteristica": "Pantalla",
+      "valor": "IPS de 15,6 pulgadas a 144 Hz"
+    },
+    {
+      "id": 62,
+      "productoId": "13",
+      "caracteristica": "Procesador",
+      "valor": "AMD Ryzen 7"
+    },
+    {
+      "id": 63,
+      "productoId": "13",
+      "caracteristica": "Gráfica",
+      "valor": "NVIDIA GeForce RTX 4060 de 8 GB"
+    },
+    {
+      "id": 64,
+      "productoId": "13",
+      "caracteristica": "RAM",
+      "valor": "16 GB DDR5"
+    },
+    {
+      "id": 65,
+      "productoId": "13",
+      "caracteristica": "Almacenamiento",
+      "valor": "SSD NVMe de 1 TB"
+    },
+    {
+      "id": 66,
+      "productoId": "14",
+      "caracteristica": "Pantalla",
+      "valor": "OLED de 14 pulgadas"
+    },
+    {
+      "id": 67,
+      "productoId": "14",
+      "caracteristica": "Procesador",
+      "valor": "Intel Core Ultra"
+    },
+    {
+      "id": 68,
+      "productoId": "14",
+      "caracteristica": "RAM",
+      "valor": "16 GB"
+    },
+    {
+      "id": 69,
+      "productoId": "14",
+      "caracteristica": "Almacenamiento",
+      "valor": "SSD NVMe de 512 GB"
+    },
+    {
+      "id": 70,
+      "productoId": "14",
+      "caracteristica": "Peso",
+      "valor": "1,2 kg aprox."
+    }
+  ],
+  "opiniones": [
+    {
+      "id": "1",
+      "productoId": "1",
+      "usuario": "Laura",
+      "fecha": "2026-10-12",
+      "texto": "Va como un tiro. Con buena refrigeración no pasa de 70 grados.",
+      "valoracion": 5
+    },
+    {
+      "id": "2",
+      "productoId": "1",
+      "usuario": "Miguel",
+      "fecha": "2026-09-30",
+      "texto": "Muy potente, aunque consume bastante.",
+      "valoracion": 4
+    },
+    {
+      "id": "3",
+      "productoId": "1",
+      "usuario": "Sara",
+      "fecha": "2026-08-21",
+      "texto": "Lo uso para editar vídeo y estoy encantada.",
+      "valoracion": 5
+    },
+    {
+      "id": "4",
+      "productoId": "2",
+      "usuario": "Carlos",
+      "fecha": "2026-11-02",
+      "texto": "El mejor procesador que he tenido.",
+      "valoracion": 5
+    },
+    {
+      "id": "5",
+      "productoId": "2",
+      "usuario": "Elena",
+      "fecha": "2026-10-18",
+      "texto": "Se calienta un poco con el disipador que tenía.",
+      "valoracion": 3
+    },
+    {
+      "id": "6",
+      "productoId": "3",
+      "usuario": "Pablo",
+      "fecha": "2026-07-14",
+      "texto": "Imbatible por este precio.",
+      "valoracion": 5
+    },
+    {
+      "id": "7",
+      "productoId": "3",
+      "usuario": "Nuria",
+      "fecha": "2026-06-02",
+      "texto": "Cumple de sobra para el día a día.",
+      "valoracion": 4
+    },
+    {
+      "id": "8",
+      "productoId": "4",
+      "usuario": "Iván",
+      "fecha": "2026-10-25",
+      "texto": "Silenciosa y muy eficiente.",
+      "valoracion": 5
+    },
+    {
+      "id": "9",
+      "productoId": "4",
+      "usuario": "Marta",
+      "fecha": "2026-10-01",
+      "texto": "Buena, pero algo cara.",
+      "valoracion": 4
+    },
+    {
+      "id": "10",
+      "productoId": "4",
+      "usuario": "Jorge",
+      "fecha": "2026-09-09",
+      "texto": "Juego a todo en ultra a 1440p.",
+      "valoracion": 5
+    },
+    {
+      "id": "11",
+      "productoId": "5",
+      "usuario": "Raúl",
+      "fecha": "2026-08-11",
+      "texto": "Sus 16 GB se notan en los juegos modernos.",
+      "valoracion": 5
+    },
+    {
+      "id": "12",
+      "productoId": "5",
+      "usuario": "Alba",
+      "fecha": "2026-07-29",
+      "texto": "Los drivers me dieron algún problema al principio.",
+      "valoracion": 3
+    },
+    {
+      "id": "13",
+      "productoId": "6",
+      "usuario": "Diego",
+      "fecha": "2026-11-10",
+      "texto": "Activé el perfil XMP y a funcionar.",
+      "valoracion": 5
+    },
+    {
+      "id": "14",
+      "productoId": "6",
+      "usuario": "Lucía",
+      "fecha": "2026-10-05",
+      "texto": "Estables y rápidas.",
+      "valoracion": 4
+    },
+    {
+      "id": "15",
+      "productoId": "7",
+      "usuario": "Andrés",
+      "fecha": "2026-05-17",
+      "texto": "Le han dado una segunda vida a mi PC.",
+      "valoracion": 5
+    },
+    {
+      "id": "16",
+      "productoId": "8",
+      "usuario": "Cristina",
+      "fecha": "2026-11-15",
+      "texto": "Windows arranca en segundos.",
+      "valoracion": 5
+    },
+    {
+      "id": "17",
+      "productoId": "8",
+      "usuario": "Óscar",
+      "fecha": "2026-10-22",
+      "texto": "Rapidísimo, pero conviene ponerle disipador.",
+      "valoracion": 4
+    },
+    {
+      "id": "18",
+      "productoId": "8",
+      "usuario": "Irene",
+      "fecha": "2026-09-13",
+      "texto": "Fácil de instalar.",
+      "valoracion": 5
+    },
+    {
+      "id": "19",
+      "productoId": "9",
+      "usuario": "Tomás",
+      "fecha": "2026-04-08",
+      "texto": "Hace algo de ruido, pero es barato.",
+      "valoracion": 3
+    },
+    {
+      "id": "20",
+      "productoId": "9",
+      "usuario": "Eva",
+      "fecha": "2026-03-19",
+      "texto": "Perfecto para copias de seguridad.",
+      "valoracion": 4
+    },
+    {
+      "id": "21",
+      "productoId": "10",
+      "usuario": "Rubén",
+      "fecha": "2026-10-30",
+      "texto": "Colores espectaculares.",
+      "valoracion": 5
+    },
+    {
+      "id": "22",
+      "productoId": "10",
+      "usuario": "Paula",
+      "fecha": "2026-09-27",
+      "texto": "La peana podría ser más estable.",
+      "valoracion": 4
+    },
+    {
+      "id": "23",
+      "productoId": "11",
+      "usuario": "Sergio",
+      "fecha": "2026-08-03",
+      "texto": "Muy cómodo y preciso.",
+      "valoracion": 5
+    },
+    {
+      "id": "24",
+      "productoId": "11",
+      "usuario": "Noelia",
+      "fecha": "2026-07-07",
+      "texto": "Es un poco pesado para mi gusto.",
+      "valoracion": 3
+    },
+    {
+      "id": "25",
+      "productoId": "11",
+      "usuario": "Hugo",
+      "fecha": "2026-06-15",
+      "texto": "Llevo años con este modelo y repito.",
+      "valoracion": 5
+    },
+    {
+      "id": "26",
+      "productoId": "12",
+      "usuario": "Ana",
+      "fecha": "2026-09-01",
+      "texto": "Suena genial y es muy robusto.",
+      "valoracion": 5
+    },
+    {
+      "id": "27",
+      "productoId": "12",
+      "usuario": "Álvaro",
+      "fecha": "2026-08-19",
+      "texto": "El software es mejorable.",
+      "valoracion": 4
+    },
+    {
+      "id": "28",
+      "productoId": "13",
+      "usuario": "Víctor",
+      "fecha": "2026-11-05",
+      "texto": "Potente y bien refrigerado.",
+      "valoracion": 5
+    },
+    {
+      "id": "29",
+      "productoId": "13",
+      "usuario": "Julia",
+      "fecha": "2026-10-11",
+      "texto": "La batería dura poco si juegas.",
+      "valoracion": 3
+    }
+  ]
+}
